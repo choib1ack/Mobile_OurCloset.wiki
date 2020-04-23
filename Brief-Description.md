@@ -7,4 +7,4 @@
 - You can borrow clothes from a nearby user when you don't have clothes to wear in a special place.
 
 
-<pre>\*\* Make my own closet in my smart phone and share my coordinator and unused products with people. \*\*
+** Make my own closet in my smart phone and share my coordinator and unused products with people.
