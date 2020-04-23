@@ -2,7 +2,7 @@ Description of the Mobile Programming Project
 ===
 
 >### Title
->>Our Closet
+>>## Our Closet
 
 >>To share clothes that we don’t wear with users.
 
