@@ -1,7 +1,7 @@
 > Technical Points
 >> ### DataBase
-*  Implement server using **Firebase** to store member information and closets.
+*  Implementing server using **Firebase** to store member information and closets.
 >> ### GPS
-* Using GPS to search people around you for sharing closets.
+* Implementing for sharing closet that searches people around you using GPS.
 >> ### Open CV
-* Using OpenCV grab_cut algorithm to remove image background.
+* Implementing for removing image background Using OpenCV grab_cut algorithm.
