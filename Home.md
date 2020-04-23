@@ -1,4 +1,6 @@
-## Description of the Mobile Programming Project
+Description of the Mobile Programming Project
+===
+
 ## [1. Title] (https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Project-Title)
 ## [2. Contents]
 ## [3. Key features]
