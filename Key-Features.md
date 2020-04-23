@@ -1,4 +1,4 @@
-> Key Features
+## Key Features
 * Can easily find the product I have by searching.
 * Can easily coordinate by saving my coordinator.
 * You can see how others coordinate.
