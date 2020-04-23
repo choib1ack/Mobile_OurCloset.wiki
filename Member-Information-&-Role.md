@@ -1,6 +1,8 @@
-> Member Information & Role
-||김광륜 | 배종호 | 이원창 | 임재신 |
-|:-|:-:|:-:|:-:|:-:|
-Student ID| 201533630 | 201533646 | 201533662 | 201533664|
-Email |gais0726@gmail.com|jhtop96@naver.com|dnjs7651@gmail.com|adamsin@naver.com|
-Role |Chat, whisper function, socket programming|Make timetable algorithm|Linking JAVA, Excel File, Generalization|JAVA SWING Client Design, JAVA SWING Chatting Design, UI |
+>## Member Information & Role
+||최준헌 | 이진원 | 이상운 |
+|:-|:-:|:-:|:-:|
+Student ID| 201533673 | 201433705 | 201635832 |
+Email |chjh12100@gmail.com|wlsdnjs1120@naver.com|dltkddns79@gmail.com|
+Role |Implementing Closet, Cordinator/Final Presentation|Implementing Sign up, Log in/Final Report|Implementing Share Closet/Proposal Presentation|
+
+***
