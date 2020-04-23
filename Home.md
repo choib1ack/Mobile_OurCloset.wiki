@@ -6,5 +6,5 @@ Description of the Mobile Programming Project
 >### [Contents](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Contents)
 >### [Key Features](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Key-Features)
 >### [Technical Points](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Technical-Points)
->### [Member Information & Role](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Meber-Information-&-Role)
+>### [Member Information & Role](https://github.com/JunHeon-Ch/Mobile-Programming-Project/wiki/Member-Information-&-Role)
 >### [Timeline](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Timeline)
