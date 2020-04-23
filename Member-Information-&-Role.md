@@ -1,4 +1,4 @@
->## Member Information & Role
+## Member Information & Role
 ||최준헌 | 이진원 | 이상운 |
 |:-|:-:|:-:|:-:|
 Student ID| 201533673 | 201433705 | 201635832 |
