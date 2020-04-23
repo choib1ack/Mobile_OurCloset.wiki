@@ -1,7 +1,7 @@
 Description of the Mobile Programming Project
 ===
 
-### [Title]
+>### [Title]
 Out Closet
 ### [Contents](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Contents)
 ### [Key Features](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Key-Features)
