@@ -2,7 +2,7 @@ Description of the Mobile Programming Project
 ===
 
 >### Title
->>Out Closet
+>>Our Closet
 >### [Contents](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Contents)
 >### [Key Features](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Key-Features)
 >### [Technical Points](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Technical-Points)
