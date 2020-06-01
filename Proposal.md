@@ -1,4 +1,4 @@
-Description of the Mobile Programming Project Proposal
+Mobile Programming Project Proposal
 ===
 
 ### [Title](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Title)
