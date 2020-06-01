@@ -2,8 +2,8 @@
 ### Sign-up & Log-in
 * Firebase connection : complete implementation
 * Sign-up : complete implementation
-> * Check if you are a member when accessing to app
--	If you are not a member, go to sign-up view.
+>* Check if you are a member when accessing to app
+>* If you are not a member, go to sign-up view.
 -	When sign-up for a member, sign up by checking validity of e-mail address, password and whether ID is existed or not.
 -	Log-in : complete implementation
 -	Automatically log-in after sign-up is completed.
