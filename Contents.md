@@ -37,7 +37,6 @@
 #### If you want to share your clothes
 * Click on the clothes you want to share in the closet.
 * Click the Share button.
-***
 #### If you want to borrow someone else's clothes,
 * Click the Our Closet button.
 * Enter the desired product name and brand name or select a category, color,and season.
