@@ -1,4 +1,4 @@
-## Contents
+## Implementation Progress
 ### Sign-up & Log-in
 * Firebase connection : complete implementation
 * Sign-up : complete implementation
