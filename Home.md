@@ -1,6 +1,11 @@
 Description of the Mobile Programming Project
 ===
 
-### [Proposal](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Proposal)
-### [Progress](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Progress)
+### [Title](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Title)
+### [Brief Description](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Brief-Description)
+### [Contents](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Contents)
+### [Key Features](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Key-Features)
+### [Differences from existing apps](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Differences-from-existing-apps)
+### [Technical Points](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Technical-Points)
+### [Member Information & Role](https://github.com/JunHeon-Ch/Mobile-Programming-Project/wiki/Member-Information-&-Role)
 ### [Trailer video](https://youtu.be/71wZpwm_JU0)
