@@ -102,6 +102,8 @@ Email |chjh12100@gmail.com|wlsdnjs1120@naver.com|dltkddns79@gmail.com|
 Role |Implementing Closet, Cordinator/Final Presentation|Implementing Sign up, Log in/Final Report|Implementing Share Closet/Proposal Presentation|
 
 ## [Trailer video](https://youtu.be/71wZpwm_JU0)
+* If you want to watch our trailer video, please click on the image.
+
 [![](http://img.youtube.com/vi/71wZpwm_JU0/0.jpg)](http://www.youtube.com/watch?v=71wZpwm_JU0 "")
  
 ## [Presentation material](https://github.com/JunHeon-Ch/Mobile-Programming-Project/blob/master/MP_Final%20Presentation.pdf)
