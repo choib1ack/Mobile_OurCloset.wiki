@@ -104,4 +104,4 @@ Role |Implementing Closet, Cordinator/Final Presentation|Implementing Sign up, L
 ## [Trailer video](https://youtu.be/71wZpwm_JU0)
 <iframe width="640" height="360" src="https://youtu.be/71wZpwm_JU0" frameborder="0" gesture="media" allowfullscreen=""></iframe>
 
-## [Presentation material](https://github.com/JunHeon-Ch/Mobile-Programming-Project/blob/master/MP_Final-Presentation.pptx)
+## [Presentation material](https://github.com/JunHeon-Ch/Mobile-Programming-Project/blob/master/MP_Final%20Presentation.pdf)
