@@ -7,6 +7,7 @@ Description of the Mobile Programming Project
 [![](http://img.youtube.com/vi/71wZpwm_JU0/0.jpg)](http://www.youtube.com/watch?v=71wZpwm_JU0 "")
  
 ## [Presentation material](https://github.com/JunHeon-Ch/Mobile-Programming-Project/blob/master/MP_Final%20Presentation.pdf)
+If you want to watch our presentation material, please click on the title.
 
 ## [Title](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Title)
 ### Our Closet
