@@ -9,4 +9,4 @@ Description of the Mobile Programming Project
 ### [Technical Points](https://github.com/JunHeon-Ch/MobileProgrammingProject/wiki/Technical-Points)
 ### [Member Information & Role](https://github.com/JunHeon-Ch/Mobile-Programming-Project/wiki/Member-Information-&-Role)
 ### [Trailer video](https://youtu.be/71wZpwm_JU0)
-[![Watch the video](https://i.imgur.com/vKb2F1B.png)](https://youtu.be/71wZpwm_JU0)
+[![Watch the video](https://github.com/JunHeon-Ch/Mobile-Programming-Project/blob/master/wiki_image/loadingback.png)](https://youtu.be/71wZpwm_JU0)
