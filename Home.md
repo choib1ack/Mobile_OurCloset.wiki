@@ -102,3 +102,4 @@ Email |chjh12100@gmail.com|wlsdnjs1120@naver.com|dltkddns79@gmail.com|
 Role |Implementing Closet, Cordinator/Final Presentation|Implementing Sign up, Log in/Final Report|Implementing Share Closet/Proposal Presentation|
 
 ## [Trailer video](https://youtu.be/71wZpwm_JU0)
+<iframe width="640" height="360" src="https://youtu.be/71wZpwm_JU0" frameborder="0" gesture="media" allowfullscreen=""></iframe>
